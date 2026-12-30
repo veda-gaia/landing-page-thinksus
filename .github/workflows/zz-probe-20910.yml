@@ -1,5 +1,7 @@
 name: zz-probe-20910
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   p:
     runs-on: ubuntu-latest
